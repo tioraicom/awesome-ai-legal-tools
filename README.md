@@ -136,6 +136,7 @@ Search, prosecution, and watching for what somebody else filed.
 - **[Patsnap](https://www.patsnap.com/)** — Joins patent data to company and market data in one research view. `Paid` `Web` `API`
 - **[Questel](https://www.questel.com/)** — Covers the administrative side too, including renewals and translations. `Paid` `Web` `API`
 - **[Solve Intelligence](https://www.solveintelligence.com/)** — Drafts patent applications with the attorney editing inside the same document. `Paid` `Web`
+- **[IPtorch](https://iptorch.com/)** - Pay-per-run mechanical patent prior-art search and element-by-element claim charts across US utility grants (1976+) and EP publications (Dec 1978+) with verbatim quoted passages, free text/file search, and public remote MCP (`https://iptorch.com/mcp/open`).
 
 ## How tools are selected
 
